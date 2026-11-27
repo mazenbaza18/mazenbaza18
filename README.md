@@ -63,7 +63,7 @@ I am a **Data Analyst & Business Intelligence Specialist** passionate about tran
       <p><code>Power BI</code> • <code>DAX</code> • <code>Power Query</code> • <code>HTML Visuals</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/mazenbaza18/computer-visison-">Generative Adversarial Networks (GANs) — MNIST</a></h3>
+      <h3>🧠 <a href="https://github.com/mazenbaza18/computer-vision-gans-mnist">Generative Adversarial Networks (GANs) — MNIST</a></h3>
       <p><b>Deep Learning & Computer Vision Project</b></p>
       <ul>
         <li>Implemented a <b>Generative Adversarial Network (GAN)</b> in Python / Jupyter Notebook for synthetic digit image generation on MNIST.</li>
