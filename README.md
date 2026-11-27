@@ -63,7 +63,7 @@ mazen_ali:
   <tr>
     <td width="52%" valign="top">
       <h3>🏢 <a href="https://github.com/mazenbaza18/memaar-al-morshedy-collection-powerbi">Memaar Al Morshedy — Collection & Portfolio Risk Dashboard</a></h3>
-      <p><b>End-to-End Power BI Graduation Project (Route Academy)</b></p>
+      <p><b>Final Power BI Project (Route Academy)</b></p>
       <ul>
         <li><b>Scale:</b> Analyzed <b>73,943 units</b> & <b>3,088 contracts</b> (~<b>18.64B EGP</b> unit value) across <b>8 residential compounds</b>.</li>
         <li><b>Architecture:</b> Engineered a <b>36-page interactive report</b> with zero-tab button navigation (Overall, Bank, Cash, Bank-wise, & Cut-off Date Summary).</li>
