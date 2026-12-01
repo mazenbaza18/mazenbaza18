@@ -1,0 +1,8 @@
+<svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" fill="#242938" rx="60"/>
+  <ellipse cx="128" cy="70" rx="66" ry="22" fill="#EE352C"/>
+  <path d="M62 70V114C62 126.15 91.549 136 128 136C164.451 136 194 126.15 194 114V70C194 82.15 164.451 92 128 92C91.549 92 62 82.15 62 70Z" fill="#CC2927"/>
+  <path d="M62 114V158C62 170.15 91.549 180 128 180C164.451 180 194 170.15 194 158V114C194 126.15 164.451 136 128 136C91.549 136 62 126.15 62 114Z" fill="#B91C1C"/>
+  <rect x="74" y="156" width="108" height="44" rx="10" fill="#18181B" stroke="#EF4444" stroke-width="4"/>
+  <text x="128" y="187" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="26" fill="#FFFFFF">MSSQL</text>
+</svg>

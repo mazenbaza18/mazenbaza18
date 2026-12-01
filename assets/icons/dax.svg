@@ -1,0 +1,6 @@
+<svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" fill="#242938" rx="60"/>
+  <rect x="40" y="46" width="176" height="164" rx="28" fill="#1D3557" fill-opacity="0.65" stroke="#F2C811" stroke-width="6"/>
+  <text x="128" y="138" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="64" fill="#F2C811">DAX</text>
+  <rect x="68" y="162" width="120" height="10" rx="5" fill="#38BDF8"/>
+</svg>

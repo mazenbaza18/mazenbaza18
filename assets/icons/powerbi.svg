@@ -1,0 +1,22 @@
+<svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" fill="#242938" rx="60"/>
+  <svg x="54" y="40" width="148" height="176" viewBox="0 0 1200 1600" fill="none">
+    <defs>
+      <linearGradient id="pbi0" x1="650" y1="0" x2="1150" y2="1550" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#E6AD10"/>
+        <stop offset="1" stop-color="#C87E0E"/>
+      </linearGradient>
+      <linearGradient id="pbi1" x1="325" y1="400" x2="880" y2="1560" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#F6D751"/>
+        <stop offset="1" stop-color="#E6AD10"/>
+      </linearGradient>
+      <linearGradient id="pbi2" x1="0" y1="800" x2="320" y2="1580" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#F9E589"/>
+        <stop offset="1" stop-color="#F6D751"/>
+      </linearGradient>
+    </defs>
+    <path d="M1133.25 0C1170.11 0 1200 29.885 1200 66.75V1533.25C1200 1570.11 1170.11 1600 1133.25 1600H716.75C679.885 1600 650 1570.11 650 1533.25V66.75C650 29.885 679.885 0 716.75 0H1133.25Z" fill="url(#pbi0)"/>
+    <path d="M875 466.667V1600H325V466.667C325 429.848 354.848 400 391.667 400H808.333C845.152 400 875 429.848 875 466.667Z" fill="url(#pbi1)"/>
+    <path d="M0 866.667V1533.33C0 1570.15 29.848 1600 66.667 1600H550V866.667C550 829.848 520.152 800 483.333 800H66.667C29.848 800 0 829.848 0 866.667Z" fill="url(#pbi2)"/>
+  </svg>
+</svg>

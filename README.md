@@ -1,10 +1,11 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Hi+there%2C+I'm+Mazen+Ali;Data+Analyst+%7C+BI+%26+Data+Engineering;Power+BI+%7C+DAX+%7C+Power+Query+%7C+SQL+%7C+Python;Turning+Raw+Data+into+Actionable+Insights" alt="Mazen Ali Typing Banner" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=Hi+there%2C+I'm+Mazen+Ali;Computers+%26+AI+(Machine+Learning)+%40+MNU;Data+Analyst+%E2%80%A2+BI+Developer+%E2%80%A2+ML+Enthusiast;Power+BI+%E2%80%A2+SQL+%E2%80%A2+Python+%E2%80%A2+Machine+Learning" alt="Mazen Ali Typing Banner" />
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mazen_Ali-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mazen-baza-75899b329/)
+[![Instagram](https://img.shields.io/badge/Instagram-mazen__baza-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mazen_baza/)
 [![Email](https://img.shields.io/badge/Email-mazenbaza188%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mazenbaza188@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=mazenbaza18&color=0ea5e9&style=for-the-badge&label=VIEWS)
 
@@ -14,62 +15,75 @@
 
 ### 👨‍💻 About Me
 
-I am a fourth-year undergraduate at the **Faculty of Computers and Artificial Intelligence, Menoufia National University (MNU)**, majoring in **Machine Learning**, specializing in **Data Analysis** and **Business Intelligence** with strong foundations in **Data Engineering**.
-
-- 📊 **Core Focus:** Exploratory Data Analysis (EDA), Data Cleaning & Profiling, Relational Data Modeling, KPI Development, Financial & Collection Analytics, and Data Storytelling.
-- 🛠️ **Analytics & BI Workflow:** Building structured ETL pipelines, relational schemas, DAX measures, and executive-ready interactive reports using **Power BI**, **SQL**, **Python**, and **Microsoft Excel**.
-- 🎓 **Education & Continuous Learning:** Combining academic foundations in Data Science, Machine Learning, Database Systems, and Data Warehousing with practical industry training at **Route Academy**, **ITI**, and **NTI**.
-- 📍 **Location & Availability:** Shebin El-Kom, Menoufia, Egypt — open to **Internships** and **Junior Data Analyst / BI Developer** roles *(Remote, Hybrid, or On-site)*.
-
----
-
-### 🎓 Education & Technical Training
-
-| Program / Track | Institution | Timeline | Focus Areas |
-| :--- | :--- | :--- | :--- |
-| **B.Sc. in Computers & Artificial Intelligence** *(Major: Machine Learning)* | **Menoufia National University (MNU)** | 2023 – 2027 *(Expected)* | Data Science & Analytics, Machine Learning, Database Systems, Data Warehousing, Digital Image Processing |
-| **Complete Data Analysis Diploma** | **Route Academy** | 2026 | Microsoft Excel, SQL, Power Query, Power BI, DAX |
-| **Full Stack .NET Development Track** *(2-Year University-Partnered Program)* | **Information Technology Institute (ITI)** | Aug 2025 – Present | C#, ASP.NET, SQL Server, Relational Schema Design, HTML, CSS, JavaScript |
-| **Computer Vision Training** *(1-Month Specialized Program)* | **National Telecommunication Institute (NTI)** | Jul – Aug 2025 | Computer Vision Fundamentals, Digital Image Processing, Python Applied CV Workflows |
+- 🎓 Undergraduate student at the **Faculty of Computers and Artificial Intelligence, Menoufia National University (MNU)**, majoring in **Machine Learning**
+- 📊 Specializing in **Data Analysis & Business Intelligence**, transforming complex raw datasets into clean relational models, automated ETL pipelines, and executive dashboards (**Power BI**, **DAX**, **Power Query**, **SQL**, **Excel**)
+- 🤖 Hands-on foundation in **Machine Learning & Deep Learning**, building lightweight AI models and applied computer vision workflows aligned with my academic major (**Python**, **Scikit-learn**, **PyTorch**, **TensorFlow**)
+- 💻 Experienced with **Databases, Backend & Design Tools** including **SQL Server**, **MySQL**, **Oracle**, **C# (.NET)**, **Figma**, **Visual Studio**, and **VS Code**
+- 📜 Completed the **Data Analysis Diploma** at **Route Academy**, alongside technical training at **ITI (Full Stack .NET)** and **NTI (Computer Vision)**
+- 🚀 Passionate about continuous learning, teamwork, and solving real-world problems with data-driven and AI-powered solutions — open to **Internships & Junior Roles**
 
 ---
 
-### 🛠️ Technical Stack & Competencies
+### 🛠️ Tech Stack
 
 <div align="center">
 
-**Business Intelligence & Visualization**  
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-KPI_Modeling-0078D4?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power_Query-ETL-217346?style=for-the-badge)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-
-**Databases & Data Engineering**  
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-**Programming & Developer Tools**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-.NET_%2F_ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
+**Data Analytics & Business Intelligence**  
+<img src="https://raw.githubusercontent.com/mazenbaza18/mazenbaza18/main/assets/icons/powerbi.svg" width="48" height="48" alt="Power BI" title="Power BI" />
+<img src="https://raw.githubusercontent.com/mazenbaza18/mazenbaza18/main/assets/icons/dax.svg" width="48" height="48" alt="DAX" title="DAX" />
+<img src="https://raw.githubusercontent.com/mazenbaza18/mazenbaza18/main/assets/icons/powerquery.svg" width="48" height="48" alt="Power Query" title="Power Query" />
+<img src="https://raw.githubusercontent.com/mazenbaza18/mazenbaza18/main/assets/icons/excel.svg" width="48" height="48" alt="Microsoft Excel" title="Microsoft Excel" />
 
 <br/>
 
-- **Data Analysis & BI:** Exploratory Data Analysis (EDA), Data Cleaning & Transformation, Data Profiling, Data Quality Checks, Trend Analysis, Financial & Collection Analytics, KPI Development, Dashboard Design.
-- **Data Modeling & Engineering:** Relational Data Modeling, Joins & Aggregations, Data Warehousing Concepts, ODBC Connectivity.
-- **Programming & Web Foundations:** Python, SQL, C# (.NET / ASP.NET), HTML, CSS, JavaScript.
-- **Developer Tools:** Visual Studio Code, Visual Studio, Jupyter, FFmpeg, Git & GitHub.
-- **Soft Skills & Languages:** Team Leadership, Problem Solving, Communication, Time Management, Working Under Pressure, Adaptability | **Languages:** Arabic (Native), English (Very Good).
+**Machine Learning, AI & Data Science**  
+<img src="https://skillicons.dev/icons?i=py" height="48" alt="Python" title="Python" />
+<img src="https://raw.githubusercontent.com/mazenbaza18/mazenbaza18/main/assets/icons/pandas.svg" width="48" height="48" alt="Pandas" title="Pandas" />
+<img src="https://raw.githubusercontent.com/mazenbaza18/mazenbaza18/main/assets/icons/numpy.svg" width="48" height="48" alt="NumPy" title="NumPy" />
+<img src="https://skillicons.dev/icons?i=sklearn" height="48" alt="Scikit-learn" title="Scikit-learn" />
+<img src="https://skillicons.dev/icons?i=pytorch" height="48" alt="PyTorch" title="PyTorch" />
+<img src="https://skillicons.dev/icons?i=tensorflow" height="48" alt="TensorFlow" title="TensorFlow" />
+<img src="https://skillicons.dev/icons?i=opencv" height="48" alt="OpenCV" title="OpenCV" />
+<img src="https://raw.githubusercontent.com/mazenbaza18/mazenbaza18/main/assets/icons/jupyter.svg" width="48" height="48" alt="Jupyter Notebook" title="Jupyter Notebook" />
+
+<br/>
+
+**Databases & Data Engineering**  
+<img src="https://raw.githubusercontent.com/mazenbaza18/mazenbaza18/main/assets/icons/sqlserver.svg" width="48" height="48" alt="SQL Server" title="Microsoft SQL Server" />
+<img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL" title="MySQL" />
+<img src="https://raw.githubusercontent.com/mazenbaza18/mazenbaza18/main/assets/icons/oracle.svg" width="48" height="48" alt="Oracle" title="Oracle Database" />
+<img src="https://skillicons.dev/icons?i=postgres" height="48" alt="SQL / PostgreSQL" title="SQL / PostgreSQL" />
+<img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker" title="Docker" />
+
+<br/>
+
+**Development, UI/UX & Tools**  
+<img src="https://skillicons.dev/icons?i=cs" height="48" alt="C#" title="C#" />
+<img src="https://skillicons.dev/icons?i=dotnet" height="48" alt=".NET" title=".NET / ASP.NET" />
+<img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML5" title="HTML5" />
+<img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS3" title="CSS3" />
+<img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript" title="JavaScript" />
+<img src="https://skillicons.dev/icons?i=figma" height="48" alt="Figma" title="Figma" />
+<img src="https://skillicons.dev/icons?i=visualstudio" height="48" alt="Visual Studio" title="Visual Studio" />
+<img src="https://skillicons.dev/icons?i=vscode" height="48" alt="VS Code" title="Visual Studio Code" />
+<img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" title="Git" />
+<img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub" title="GitHub" />
+
+</div>
+
+---
+
+### 📈 GitHub Stats & Contribution Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=mazenbaza18&theme=tokyonight&hide_border=true" alt="Mazen Ali GitHub Streak" />
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mazenbaza18&theme=tokyonight" alt="Mazen Ali Contribution Graph & Profile Summary" />
+
+</div>
 
 ---
 
@@ -77,9 +91,12 @@ I am a fourth-year undergraduate at the **Faculty of Computers and Artificial In
 
 <div align="center">
 
-Open to collaborating on **Data Analysis**, **Business Intelligence**, and **Data Engineering** opportunities.
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mazen-baza-75899b329/)
+[![Instagram](https://img.shields.io/badge/Instagram-mazen__baza-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mazen_baza/)
 [![Email](https://img.shields.io/badge/Email-mazenbaza188%40gmail.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mazenbaza188@gmail.com)
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0369a1,100:38bdf8&height=135&section=footer&text=Thank%20You%20For%20Visiting!&fontSize=30&fontColor=ffffff&fontAlignY=68&desc=Data%20Analytics%20%E2%80%A2%20Business%20Intelligence%20%E2%80%A2%20Machine%20Learning&descSize=14&descAlignY=86&animation=fadeIn" width="100%" alt="Thank You For Visiting Banner" />
 
 </div>
