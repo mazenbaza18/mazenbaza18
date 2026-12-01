@@ -56,6 +56,8 @@ I am a fourth-year undergraduate at the **Faculty of Computers and Artificial In
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-.NET_%2F_ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -65,7 +67,9 @@ I am a fourth-year undergraduate at the **Faculty of Computers and Artificial In
 
 - **Data Analysis & BI:** Exploratory Data Analysis (EDA), Data Cleaning & Transformation, Data Profiling, Data Quality Checks, Trend Analysis, Financial & Collection Analytics, KPI Development, Dashboard Design.
 - **Data Modeling & Engineering:** Relational Data Modeling, Joins & Aggregations, Data Warehousing Concepts, ODBC Connectivity.
-- **Languages & Web Foundations:** Python, SQL, C# (.NET / ASP.NET), HTML, CSS, JavaScript.
+- **Programming & Web Foundations:** Python, SQL, C# (.NET / ASP.NET), HTML, CSS, JavaScript.
+- **Developer Tools:** Visual Studio Code, Visual Studio, Jupyter, FFmpeg, Git & GitHub.
+- **Soft Skills & Languages:** Team Leadership, Problem Solving, Communication, Time Management, Working Under Pressure, Adaptability | **Languages:** Arabic (Native), English (Very Good).
 
 ---
 
