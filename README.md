@@ -14,7 +14,7 @@
 
 ### 👨‍💻 About Me
 
-I am a fourth-year undergraduate at the **Faculty of Computers and Artificial Intelligence, Menoufia National University (MNU)**, majoring in **Machine Learning** (**GPA: 3.28 / 4.0**, Grade: **Very Good**), specializing in **Data Analysis** and **Business Intelligence** with strong foundations in **Data Engineering**.
+I am a fourth-year undergraduate at the **Faculty of Computers and Artificial Intelligence, Menoufia National University (MNU)**, majoring in **Machine Learning**, specializing in **Data Analysis** and **Business Intelligence** with strong foundations in **Data Engineering**.
 
 - 📊 **Core Focus:** Exploratory Data Analysis (EDA), Data Cleaning & Profiling, Relational Data Modeling, KPI Development, Financial & Collection Analytics, and Data Storytelling.
 - 🛠️ **Analytics & BI Workflow:** Building structured ETL pipelines, relational schemas, DAX measures, and executive-ready interactive reports using **Power BI**, **SQL**, **Python**, and **Microsoft Excel**.
@@ -27,7 +27,7 @@ I am a fourth-year undergraduate at the **Faculty of Computers and Artificial In
 
 | Program / Track | Institution | Timeline | Focus Areas |
 | :--- | :--- | :--- | :--- |
-| **B.Sc. in Computers & Artificial Intelligence** *(Major: Machine Learning \| GPA: 3.28 / 4.0)* | **Menoufia National University (MNU)** | 2023 – 2027 *(Expected)* | Data Science & Analytics, Machine Learning, Database Systems, Data Warehousing, Digital Image Processing |
+| **B.Sc. in Computers & Artificial Intelligence** *(Major: Machine Learning)* | **Menoufia National University (MNU)** | 2023 – 2027 *(Expected)* | Data Science & Analytics, Machine Learning, Database Systems, Data Warehousing, Digital Image Processing |
 | **Complete Data Analysis Diploma** | **Route Academy** | 2026 | Microsoft Excel, SQL, Power Query, Power BI, DAX |
 | **Full Stack .NET Development Track** *(2-Year University-Partnered Program)* | **Information Technology Institute (ITI)** | Aug 2025 – Present | C#, ASP.NET, SQL Server, Relational Schema Design, HTML, CSS, JavaScript |
 | **Computer Vision Training** *(1-Month Specialized Program)* | **National Telecommunication Institute (NTI)** | Jul – Aug 2025 | Computer Vision Fundamentals, Digital Image Processing, Python Applied CV Workflows |
